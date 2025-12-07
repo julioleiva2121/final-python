@@ -1,0 +1,14 @@
+
+> frontend@0.0.0 dev
+> vite
+
+Port 5173 is in use, trying another one...
+
+  VITE v7.2.6  ready in 442 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: use --host to expose
+5:29:26 PM [vite] .env changed, restarting server...
+5:29:26 PM [vite] server restarted.
+1:16:57 PM [vite] (client) hmr update /src/components/Header.jsx
+1:17:38 PM [vite] (client) hmr update /src/pages/ProductDetailPage.jsx, /src/pages/SearchPage.jsx, /src/pages/CategoryPage.jsx, /src/pages/NewProductsPage.jsx, /src/pages/OffersPage.jsx, /src/pages/ProductsPage.jsx, /src/components/FeaturedCategories.jsx, /src/components/FeaturedProducts.jsx
