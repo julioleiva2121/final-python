@@ -26,7 +26,7 @@ const ProductCard = ({ product }) => {
 
   return (
     <div className="product-card">
-      <Link to={`/p/${product.id}`}>
+      <Link to={`/p/${product.id_key}`}>
         <img src={product.image || 'https://via.placeholder.com/150'} alt={product.name} />
         {product.salePrice && <span className="discount-badge">{discount}% OFF</span>}
       </Link>

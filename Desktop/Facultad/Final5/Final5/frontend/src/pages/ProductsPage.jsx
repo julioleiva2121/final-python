@@ -37,7 +37,7 @@ const ProductsPage = () => {
       <p>Check out our exclusive collection of clothing.</p>
       <div className="product-grid">
         {products.map(product => (
-          <ProductCard key={product.id} product={product} />
+          <ProductCard key={product.id_key} product={product} />
         ))}
       </div>
     </div>

@@ -31,7 +31,7 @@ const OffersPage = () => {
       ) : (
         <div className="product-grid">
           {offerProducts.length > 0 ? (
-            offerProducts.map(product => <ProductCard key={product.id} product={product} />)
+            offerProducts.map(product => <ProductCard key={product.id_key} product={product} />)
           ) : (
             <p>No hay ofertas disponibles en este momento.</p>
           )}

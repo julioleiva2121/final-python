@@ -36,7 +36,7 @@ const SearchPage = () => {
           <p>Se encontraron {results.length} productos.</p>
           <div className="product-grid">
             {results.length > 0 ? (
-              results.map(product => <ProductCard key={product.id} product={product} />)
+              results.map(product => <ProductCard key={product.id_key} product={product} />)
             ) : (
               <p>No se encontraron productos que coincidan con tu búsqueda.</p>
             )}
