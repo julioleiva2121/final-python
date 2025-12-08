@@ -28,7 +28,7 @@ const NewProductsPage = () => {
       ) : (
         <div className="product-grid">
           {newProducts.length > 0 ? (
-            newProducts.map(product => <ProductCard key={product.id} product={product} />)
+            newProducts.map(product => <ProductCard key={product.id_key} product={product} />)
           ) : (
             <p>No hay productos nuevos en este momento.</p>
           )}

@@ -31,7 +31,7 @@ const FeaturedProducts = () => {
       ) : (
         <div className="products-grid">
           {products.map(product => (
-            <ProductCard key={product.id} product={product} />
+            <ProductCard key={product.id_key} product={product} />
           ))}
         </div>
       )}

@@ -40,12 +40,10 @@ const Header = () => {
         </div>
         <nav className="main-nav">
           {categories.map(category => (
-            <Link key={category.id_key} to={`/category/${category.name.toLowerCase()}`}>
+            <Link key={category.id_key} to={`/c/${category.name.toLowerCase()}`}>
               {category.name}
             </Link>
           ))}
-          <Link to="/nuevos-productos">Nuevo</Link>
-          <Link to="/ofertas">Ofertas</Link>
         </nav>
         <div className="user-actions">
           <form onSubmit={handleSearch} className="search-form">
